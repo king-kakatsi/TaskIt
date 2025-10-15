@@ -1,0 +1,253 @@
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+html,
+body,
+#app {
+    height: 100%;
+    margin: 0;
+}
+
+#app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-content {
+    flex: 1 0 auto;
+}
+
+
+/* dark mode card */
+
+body.dark-mode .post-card {
+    background-color: #f5f5dca3 !important;
+    color: #e9ecef;
+    border: 1px solid #333;
+}
+
+body.dark-mode .bg-fir {
+    background-color: #f5f5dcd1 !important;
+    color: #f8f9fa;
+}
+
+body.dark-mode .bg-sec {
+    background-color: #cff4ffeb !important;
+    color: #f8f9fa;
+}
+
+@keyframes popup {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+body {
+    transition: background 0.3s ease, color 0.3s ease;
+    background: linear-gradient(to right, #97561d75, lightblue);
+    color: #212529;
+}
+
+body.dark-mode {
+    background: linear-gradient(to right, #7b4e26, #0a3c4d);
+    color: #212529;
+}
+
+body.dark-mode h1 {
+    color: whitesmoke !important;
+}
+
+
+/* header */
+
+.navbar {
+    transition: background 0.3s ease, color 0.3s ease;
+    background: #fff9 !important;
+}
+
+
+/* footer */
+
+.footer-custom {
+    background: #fff9;
+    border-top: 1px solid #dee2e6;
+    color: #212529;
+    transition: background 0.3s ease, color 0.3s ease;
+    border-top: 1px solid #e9ecef;
+    padding: 12px 0;
+}
+
+body.dark-mode .footer-custom {
+    background: #fff9 !important;
+    color: #212529;
+    border-top: 1px solid #333;
+}
+
+body.dark-mode .navbar-brand {
+    color: #212529 !important;
+}
+
+.note-dates {
+    font-style: italic;
+    opacity: 0.8;
+}
+
+.note-dates i {
+    color: #6c757d;
+}
+
+
+/* Boutons personnalisés */
+
+.btn {
+    transition: all 0.3s ease;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn i {
+    font-size: 1rem;
+}
+
+.btn-outline-primary:hover {
+    background: #287fa7;
+    transform: translateY(-2px);
+}
+
+body.dark-mode .btn-outline-primary {
+    color: #212529;
+    background-color: antiquewhite;
+    border: 2px solid #287fa7;
+}
+
+body.dark-mode .btn-outline-primary:hover {
+    background-color: #cff4ffeb;
+    color: #212529;
+}
+
+.btn-outline-danger {
+    border: 2px solid #dc3545;
+}
+
+.btn-outline-danger:hover {
+    background: #dc3545;
+    color: white;
+    transform: translateY(-2px);
+}
+
+body.dark-mode .btn-outline-danger {
+    border: 2px solid #dc3545;
+    color: white;
+    background: #dc3545;
+}
+
+body.dark-mode .btn-outline-danger:hover {
+    background: #dc3545;
+    color: white;
+    transform: translateY(-2px);
+}
+
+body.dark-mode .btn-outline-warning {
+    background: #ffc107;
+    color: white;
+}
+
+body.dark-mode .modal-body {
+    background-color: #b2c2ae;
+}
+
+body.dark-mode .modal-header {
+    background-color: #b2c2ae;
+}
+
+body.dark-mode .modal-footer {
+    background-color: #b2c2ae;
+}
+
+body.dark-mode .modal-body textarea {
+    background-color: #b2c2ae;
+}
+
+body.dark-mode .modal-body input {
+    background-color: #b2c2ae;
+}
+
+body.dark-mode .modal-footer .btn-primary {
+    color: #212529;
+    background-color: #cff4ffeb;
+    border: 2px solid #cff4ffeb;
+}
+
+body.dark-mode .modal-footer .btn-primary:hover {
+    background-color: #b2c2ae;
+    color: #212529;
+    transform: translateY(-2px);
+}
+
+body.dark-mode .modal-footer .btn-danger {
+    border: 2px solid #dc3545;
+    color: white;
+    background: #dc3545;
+}
+
+body.dark-mode .modal-footer .btn-danger:hover {
+    background: #dc3545;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.modal-body {
+    background-color: #cce5ff54;
+    ;
+}
+
+.modal-header {
+    background-color: #cce5ff54;
+    ;
+}
+
+.modal-footer {
+    background-color: #cce5ff54;
+    ;
+}
+
+.modal-body textarea {
+    background-color: #cce5ff54;
+    ;
+}
+
+.modal-body input {
+    background-color: #cce5ff54;
+    ;
+}
+
+.modal-footer .btn-primary {
+    background-color: #287fa7;
+    border: 2px solid #287fa7;
+}
+
+.modal-footer .btn-primary:hover {
+    background: #287fa7;
+    transform: translateY(-2px);
+}
+
+.modal-footer .btn-danger {
+    border: 2px solid #dc3545;
+}
+
+.modal-footer .btn-danger:hover {
+    background: #dc3545;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* .post-div {
+    margin-left: 72px;
+    margin-right: -72px;
+} */
